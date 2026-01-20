@@ -1,0 +1,11 @@
+{"time":"2026-01-20T20:11:59.1829764+05:30","level":"INFO","msg":"stream: starting","core version":"0.22.3"}
+{"time":"2026-01-20T20:12:01.5518953+05:30","level":"INFO","msg":"stream: created new stream","id":"rhuoiwum"}
+{"time":"2026-01-20T20:12:01.552516+05:30","level":"INFO","msg":"handler: started","stream_id":"rhuoiwum"}
+{"time":"2026-01-20T20:12:01.5537091+05:30","level":"INFO","msg":"stream: started","id":"rhuoiwum"}
+{"time":"2026-01-20T20:12:01.5542637+05:30","level":"INFO","msg":"writer: started","stream_id":"rhuoiwum"}
+{"time":"2026-01-20T20:12:01.5542637+05:30","level":"INFO","msg":"sender: started","stream_id":"rhuoiwum"}
+{"time":"2026-01-20T20:12:19.1385086+05:30","level":"INFO","msg":"stream: closing","id":"rhuoiwum"}
+{"time":"2026-01-20T20:12:19.9408452+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-01-20T20:12:20.3502403+05:30","level":"INFO","msg":"handler: closed","stream_id":"rhuoiwum"}
+{"time":"2026-01-20T20:12:20.3539242+05:30","level":"INFO","msg":"sender: closed","stream_id":"rhuoiwum"}
+{"time":"2026-01-20T20:12:20.3543603+05:30","level":"INFO","msg":"stream: closed","id":"rhuoiwum"}

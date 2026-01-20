@@ -1,0 +1,40 @@
+{
+  "os": "Windows-11-10.0.26200-SP0",
+  "python": "CPython 3.13.7",
+  "startedAt": "2026-01-20T14:41:54.751369Z",
+  "program": "d:\\Study_IIITN\\ML-Deep Learning\\YOLO Project\\Vehicle-Detection-main\\Vehicle-Detection-main\\train.py",
+  "codePath": "YOLO Project\\Vehicle-Detection-main\\Vehicle-Detection-main\\train.py",
+  "codePathLocal": "Vehicle-Detection-main\\Vehicle-Detection-main\\train.py",
+  "git": {
+    "remote": "https://github.com/rohanrepo123/ScannedDocument_OpenCV.git",
+    "commit": "72bde942ea53e3b2bbf50c5b85ac898dc11d95c0"
+  },
+  "email": "bt23csa013@iiitn.ac.in",
+  "root": "D:\\Study_IIITN\\ML-Deep Learning\\YOLO Project",
+  "host": "LAPTOP-1KEVDESKTOP",
+  "executable": "C:\\Program Files\\Python313\\python.exe",
+  "cpu_count": 8,
+  "cpu_count_logical": 12,
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "gpu_count": 1,
+  "disk": {
+    "/": {
+      "total": "295277948928",
+      "used": "113374015488"
+    }
+  },
+  "memory": {
+    "total": "16763871232"
+  },
+  "gpu_nvidia": [
+    {
+      "name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "memoryTotal": "6439305216",
+      "cudaCores": 2560,
+      "architecture": "Ada",
+      "uuid": "GPU-63eb3543-8b52-4780-f419-57393cc69db5"
+    }
+  ],
+  "cudaVersion": "13.1",
+  "writerId": "3j6zs1rebzib0xptzee3msfc1skedlas"
+}
